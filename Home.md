@@ -3,7 +3,9 @@ You are given a number of inputs and corresponding expressions for substitutions
 Possible inputs
 
 Following variables are acceptable as input:
+
 A: bool B: bool C: bool
+
 D: float E: int F: int
 
 Expected outputs
